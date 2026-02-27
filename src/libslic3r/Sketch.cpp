@@ -276,15 +276,15 @@ void Sketch::apply_solver_state(const SolverState& state)
     }
 }
 
-// Helper to find parameter index for a point entity
-static int find_point_param_idx(const Sketch::SolverState& state, SketchEntityId id)
+// Static member methods to find parameter indices in solver state
+int Sketch::find_point_param_idx(const SolverState& state, SketchEntityId id)
 {
     for (const auto& [eid, idx] : state.point_param_map)
         if (eid == id) return idx;
     return -1;
 }
 
-static int find_radius_param_idx(const Sketch::SolverState& state, SketchEntityId id)
+int Sketch::find_radius_param_idx(const SolverState& state, SketchEntityId id)
 {
     for (const auto& [eid, idx] : state.radius_param_map)
         if (eid == id) return idx;

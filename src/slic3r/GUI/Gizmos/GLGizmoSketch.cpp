@@ -1011,7 +1011,11 @@ void GLGizmoSketch::render_extrude_controls()
     ImGui::Spacing();
 
     ImGui::PushItemWidth(120);
-    ImGui::InputDouble(_u8L("Height").c_str(), &m_extrude_height, 1.0, 5.0, "%.2f mm");
+    {
+        double step = 1.0, step_fast = 5.0;
+        ImGui::InputScalar(_u8L("Height").c_str(), ImGuiDataType_Double,
+                           &m_extrude_height, &step, &step_fast, "%.2f mm");
+    }
     ImGui::PopItemWidth();
 
     ImGui::Checkbox(_u8L("Symmetric").c_str(), &m_extrude_symmetric);

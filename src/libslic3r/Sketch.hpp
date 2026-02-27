@@ -210,8 +210,8 @@ private:
     void build_solver_state(SolverState& state) const;
     void apply_solver_state(const SolverState& state);
     int  compute_residuals(const SolverState& state, std::vector<double>& residuals) const;
-    void compute_jacobian(const SolverState& state, const std::vector<double>& residuals,
-                          std::vector<std::vector<double>>& jacobian) const;
+    static int find_point_param_idx(const SolverState& state, SketchEntityId id);
+    static int find_radius_param_idx(const SolverState& state, SketchEntityId id);
 
     // Profile extraction helpers
     struct Edge {
