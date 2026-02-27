@@ -90,6 +90,7 @@ public:
         Assembly,
         Simplify,
         BrimEars,
+        Sketch,
         //SlaSupports,
         // BBS
         //FaceRecognition,

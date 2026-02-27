@@ -473,6 +473,10 @@ set(lisbslic3r_sources
     GCode/ToolOrderUtils.cpp
     FlushVolPredictor.hpp
     FlushVolPredictor.cpp
+    Sketch.hpp
+    Sketch.cpp
+    ParametricFeature.hpp
+    ParametricFeature.cpp
 )
 
 if (APPLE)

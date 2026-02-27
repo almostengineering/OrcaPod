@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40">
+  <!-- Sketch tool icon: pencil drawing on a grid plane -->
+  <rect x="4" y="4" width="32" height="32" rx="2" fill="none" stroke="#444" stroke-width="1.5"/>
+  <!-- Grid lines -->
+  <line x1="4" y1="14" x2="36" y2="14" stroke="#ccc" stroke-width="0.5"/>
+  <line x1="4" y1="24" x2="36" y2="24" stroke="#ccc" stroke-width="0.5"/>
+  <line x1="14" y1="4" x2="14" y2="36" stroke="#ccc" stroke-width="0.5"/>
+  <line x1="24" y1="4" x2="24" y2="36" stroke="#ccc" stroke-width="0.5"/>
+  <!-- Sketch profile (L-shape) -->
+  <polyline points="10,28 10,12 22,12 22,20 28,20 28,28 10,28" fill="none" stroke="#2874d8" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Dimension arrow -->
+  <line x1="10" y1="32" x2="28" y2="32" stroke="#e44" stroke-width="1"/>
+  <polygon points="10,32 12,31 12,33" fill="#e44"/>
+  <polygon points="28,32 26,31 26,33" fill="#e44"/>
+</svg>
